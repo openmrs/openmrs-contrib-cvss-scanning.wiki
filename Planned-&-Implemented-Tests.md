@@ -51,6 +51,12 @@ N/A - Taken care of by dependency checking.
 | -------- | ------------ |
 | Brute force password attack with known admin username | ✔ |
 | Brute force password attack via REST API with known admin username | ✔ |
+| Brute force attack on login page causes lockout | ? |
+| Brute force attack on REST API causes lockout | ? |
+| Lockout on login page is not accessible at 4 minutes and 50 seconds | ? |
+| Lockout on login page is accessible after 5 minutes | ? |
+| Lockout on REST API is not accessible at 4 minutes and 50 seconds | ? |
+| Lockout on REST API is accessible after 5 minutes | ? |
 
 ### Session Management
 
