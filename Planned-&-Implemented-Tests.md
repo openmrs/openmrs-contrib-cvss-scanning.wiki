@@ -22,8 +22,9 @@ N/A - Taken care of by dependency checking.
 
 | Scenario | Implemented? |
 | -------- | ------------ |
-| Key and Vector is not generated randomly |   |
-| Key is guessed from random values |   |
+| Key is not the default value | ? |
+| Vector is not the default value | ? |
+| Key & Vector are not guessed from random values to decrypt data |   |
 
 ## Injection
 
