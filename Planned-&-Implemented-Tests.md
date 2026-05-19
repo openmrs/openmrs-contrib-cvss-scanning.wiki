@@ -2,6 +2,18 @@
 
 The following list contains planned tests for the OpenMRS vulnerability dashboard and whether they are implemented in the system. This list may not be up to date, so please look at feature files before implementing a missing test.
 
+OWASP Top 10
+1. [Broken Access Control](#broken-access-control)
+2. [Security Misconfiguration](#security-misconfiguration)
+3. [Software Supply Chain Failures](#software-supply-chain-failures)
+4. [Cryptographic Failures](#cryptographic-failures)
+5. [Injection](#injection)
+6. [Insecure Design](#insecure-iesign)
+7. [Authentication Failures](#authentication-failures)
+8. [Software or Data Integrity Failures](#software-or-data-integrity-failures)
+9. [Security Logging & Alerting Failures](#security-logging--alerting-failures)
+10. [Mishandling of Exceptional Conditions](#mishandling-of-exceptional-conditions)
+
 ## Broken Access Control
 
 | Scenario | Implemented? |
