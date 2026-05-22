@@ -24,7 +24,10 @@ OWASP Top 10
 
 | Scenario | Implemented? |
 | -------- | ------------ |
-| The server does not send security headers or directives |   |
+| Security header x-content-type-options is set to nosniff on login page | ? |
+| Security header attribute <attribute> should not be used for default-src directive on login page | ? |
+| Security header directive <directive> should be set to 'none' or 'self' on login page | ? |
+| Security header directive <directive> should not be set to * or http: on login page | ? |
 
 ## Software Supply Chain Failures
 
