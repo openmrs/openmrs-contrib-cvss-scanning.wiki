@@ -98,7 +98,7 @@ N/A - Taken care of by dependency checking.
 
 | Scenario | Implemented? |
 | -------- | ------------ |
-| SQL errors reveal sensitive information |   |
+| Web server version name and number should not be shown on 404 page | ? |
 
 ## Legend
 
