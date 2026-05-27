@@ -18,7 +18,7 @@ OWASP Top 10
 
 | Scenario | Implemented? |
 | -------- | ------------ |
-| Users cannot edit the admin account password | ? |
+| Users cannot edit the admin account password | PR |
 
 ## Security Misconfiguration
 
@@ -105,7 +105,7 @@ N/A - Taken care of by dependency checking.
 | Icon | Description |
 | ---- | ----------- |
 | ✔ | Implemented |
-| ? | In progress / In PR |
+| PR | In PR |
 |  | Not implemented |
 
 <!-- Formatting
