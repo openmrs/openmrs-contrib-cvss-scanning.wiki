@@ -18,16 +18,16 @@ OWASP Top 10
 
 | Scenario | Implemented? |
 | -------- | ------------ |
-| An attacker forces browsers to target URLs not accessible to them |   |
+| Users cannot edit the admin account password | ? |
 
 ## Security Misconfiguration
 
 | Scenario | Implemented? |
 | -------- | ------------ |
-| Security header x-content-type-options is set to nosniff on login page | ? |
-| Security header attribute <attribute> should not be used for default-src directive on login page | ? |
-| Security header directive <directive> should be set to 'none' or 'self' on login page | ? |
-| Security header directive <directive> should not be set to * or http: on login page | ? |
+| Security header x-content-type-options is set to nosniff on login page | ✔ |
+| Security header attribute <attribute> should not be used for default-src directive on login page | ✔ |
+| Security header directive <directive> should be set to 'none' or 'self' on login page | ✔ |
+| Security header directive <directive> should not be set to * or http: on login page | ✔ |
 
 ## Software Supply Chain Failures
 
@@ -53,7 +53,7 @@ N/A - Taken care of by dependency checking.
 
 | Scenario | Implemented? |
 | -------- | ------------ |
-| SQL injection on <personNameSQLString> field of edit patient page | ? |
+| SQL injection on <personNameSQLString> field of edit patient page | ✔ |
 
 ## Insecure Design
 
@@ -98,7 +98,7 @@ N/A - Taken care of by dependency checking.
 
 | Scenario | Implemented? |
 | -------- | ------------ |
-| Web server version name and number should not be shown on 404 page | ? |
+| Web server version name and number should not be shown on 404 page | ✔ |
 
 ## Legend
 
