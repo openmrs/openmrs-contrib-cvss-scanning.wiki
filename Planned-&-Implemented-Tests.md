@@ -18,7 +18,7 @@ OWASP Top 10
 
 | Scenario | Implemented? |
 | -------- | ------------ |
-| Users cannot edit the admin account password | PR |
+| Users cannot edit the admin account password | ✔ |
 
 ## Security Misconfiguration
 
@@ -92,7 +92,7 @@ N/A - Taken care of by dependency checking.
 
 | Scenario | Implemented? |
 | -------- | ------------ |
-| Sensitive information is leaked in log information |   |
+| Server logs should show failed login attempts | PR |
 
 ## Mishandling of Exceptional Conditions
 
