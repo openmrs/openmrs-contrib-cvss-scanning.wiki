@@ -34,7 +34,8 @@ Others
 
 ## Software Supply Chain Failures
 
-N/A - Taken care of by dependency checking.
+| Dependency Vulnerability Report | https://openmrs.github.io/openmrs-contrib-dependency-vulnerability-dashboard/ |
+| ------------------------------- | ----------------------------------------------------------------------------- |
 
 ## Cryptographic Failures
 
