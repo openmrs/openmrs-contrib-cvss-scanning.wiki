@@ -14,6 +14,9 @@ OWASP Top 10
 9. [Security Logging & Alerting Failures](#security-logging--alerting-failures)
 10. [Mishandling of Exceptional Conditions](#mishandling-of-exceptional-conditions)
 
+Others
+* [Memory Management Failures](#memory-management-failures)
+
 ## Broken Access Control
 
 | Scenario | Implemented? |
@@ -57,7 +60,9 @@ N/A - Taken care of by dependency checking.
 
 ## Insecure Design
 
-N/A - Taken care of by dependency checking.
+| Scenario | Implemented? |
+| -------- | ------------ |
+| Appointments should be blocked after reaching max load | PR |
 
 ## Authentication Failures
 
@@ -86,19 +91,27 @@ N/A - Taken care of by dependency checking.
 
 ## Software or Data Integrity Failures
 
-N/A - Taken care of by dependency checking.
+| Scenario | Implemented? |
+| -------- | ------------ |
+| Replace session cookies with another's session | PR |
 
 ## Security Logging & Alerting Failures
 
 | Scenario | Implemented? |
 | -------- | ------------ |
-| Server logs should show failed login attempts | PR |
+| Server logs should show failed login attempts | ✔ |
 
 ## Mishandling of Exceptional Conditions
 
 | Scenario | Implemented? |
 | -------- | ------------ |
 | Web server version name and number should not be shown on 404 page | ✔ |
+
+## Memory Management Failures
+
+| Scenario | Implemented? |
+| -------- | ------------ |
+| Integer Overflow Of Quantity On Billing Page | PR |
 
 ## Legend
 
