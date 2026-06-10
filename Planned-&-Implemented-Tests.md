@@ -95,7 +95,7 @@ Others
 
 | Scenario | Implemented? |
 | -------- | ------------ |
-| Replace session cookies with another's session | PR |
+| Replace session cookies with another's session | ✔ |
 
 ## Security Logging & Alerting Failures
 
