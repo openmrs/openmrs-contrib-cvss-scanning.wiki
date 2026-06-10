@@ -63,7 +63,7 @@ Others
 
 | Scenario | Implemented? |
 | -------- | ------------ |
-| Appointments should be blocked after reaching max load | PR |
+| Appointments should be blocked after reaching max load | ✔ |
 
 ## Authentication Failures
 
@@ -89,6 +89,7 @@ Others
 | Cookies have SameSite attribute | ✔ |
 | Session cookie should change when logging out | ✔ |
 | Session cookie hijacked | ✔ |
+| Session cookie can be used by a valid user | PR |
 
 ## Software or Data Integrity Failures
 
@@ -101,6 +102,7 @@ Others
 | Scenario | Implemented? |
 | -------- | ------------ |
 | Server logs should show failed login attempts | ✔ |
+| Server logs should not show failed login attempts with correct credentials | ✔ |
 
 ## Mishandling of Exceptional Conditions
 
@@ -112,7 +114,7 @@ Others
 
 | Scenario | Implemented? |
 | -------- | ------------ |
-| Integer Overflow Of Quantity On Billing Page | PR |
+| Integer Overflow Of Quantity On Billing Page | ✔ |
 
 ## Legend
 
