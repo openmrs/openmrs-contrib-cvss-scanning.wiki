@@ -6,7 +6,7 @@ Every day, an alert is posted to a channel in the OpenMRS Slack containing the n
 The .yml file responsible for the slack alerts can be found here: [slack-notifications.yml](https://github.com/openmrs/openmrs-contrib-cvss-scanning/blob/main/.github/workflows/slack-notifications.yml)
 
 ## Email Alerts
-Once a week on Mondays, an email is sent to security@openmrs.org if there are failing tests that meet certain criteria:
+Once a week, on Monday, an email is sent to security@openmrs.org if there are failing tests that meet certain criteria:
 * Existing tests that were once passing are now failing, regardless of severity
 * New tests that are failing, regardless of severity
 * There are failing tests that are CVSS 7.0 or higher (high or critical severity)
